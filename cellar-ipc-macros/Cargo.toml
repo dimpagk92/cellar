@@ -9,6 +9,6 @@ description = "Proc-macro for cellar-ipc: #[ipc_dispatch] derives the JSON-RPC d
 proc-macro = true
 
 [dependencies]
-syn = { version = "2", features = ["full"] }
+syn = { version = "3", features = ["full"] }
 quote = "1"
 proc-macro2 = "1"

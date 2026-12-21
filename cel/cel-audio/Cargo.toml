@@ -10,7 +10,7 @@ tracing = { workspace = true }
 thiserror = { workspace = true }
 serde = { workspace = true }
 parking_lot = "0.12"
-cpal = "0.15"
+cpal = "0.18"
 reqwest = { workspace = true, features = ["blocking", "multipart"] }
 serde_json = { workspace = true }
 
